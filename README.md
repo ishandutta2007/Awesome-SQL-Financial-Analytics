@@ -53,7 +53,7 @@ The **SQL-First Financial Analytics** market is estimated at **$12–18B** (2024
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | [![Apache Superset Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) **[Apache Superset**](https://github.com/apache/superset) | **75,849** | Enterprise-ready open-source data exploration and visualization platform featuring SQL Lab, cohort/funnel charts, caching, fine-grained RBAC, and embedded analytics. |
 | [![NocoDB Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers) **[NocoDB**](https://github.com/nocodb/nocodb) | **65,706** | Turn existing SQL databases into collaborative spreadsheet, Kanban, and chart views for finance operations teams. |
@@ -81,7 +81,7 @@ The **SQL-First Financial Analytics** market is estimated at **$12–18B** (2024
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | [![SQLGlot Stars](https://img.shields.io/github/stars/tobymao/sqlglot?style=social&color=white)](https://github.com/tobymao/sqlglot/stargazers) **[SQLGlot**](https://github.com/tobymao/sqlglot) | **9,850** | Python SQL parser, transpiler, and optimizer — essential for building cross-dialect financial SQL pipelines and query rewriting. |
 | [![Shaper Stars](https://img.shields.io/github/stars/shapeworks/shaper?style=social&color=white)](https://github.com/shapeworks/shaper) | **** | Minimalist, DuckDB-powered open-source BI dashboarding tool built around pure SQL queries. |
@@ -89,7 +89,7 @@ The **SQL-First Financial Analytics** market is estimated at **$12–18B** (2024
 | [![Bigcapital Stars](https://img.shields.io/github/stars/bigcapital-io/bigcapital?style=social&color=white)](https://github.com/bigcapital-io/bigcapital) | **** | Modern open-source double-entry accounting platform backed by a clean relational SQL schema for querying real-time P&L, balance sheets, and cash flows. |
 | [![Hummingbot / Quantitative Finance](https://img.shields.io/github/stars/hummingbot/hummingbot?style=social&color=white)](https://github.com/hummingbot/hummingbot) **[Hummingbot / Quantitative Finance SQL Toolkits (`gs-quant` / `ffn`)**](https://github.com/hummingbot/hummingbot) | **** | Open-source Python financial analysis libraries paired with SQL databases for risk, return, and portfolio analytics. |
 
-> **Note**: Star counts fetched December 2024. Projects marked `****` — please verify current counts on GitHub. Badges link directly to each repo's stargazers page.
+> **Note**: Stars_Counts fetched December 2024. Projects marked `****` — please verify current counts on GitHub. Badges link directly to each repo's stargazers page.
 
 ---
 
@@ -134,7 +134,7 @@ Your support keeps this list updated and growing! Thank you! 🙏
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes only. Pricing, features, and company metrics change frequently — always verify with vendors before making decisions. Inclusion does not imply endorsement. Open-source star counts are point-in-time snapshots.
+This list is curated for informational purposes only. Pricing, features, and company metrics change frequently — always verify with vendors before making decisions. Inclusion does not imply endorsement. Open-source Stars_Counts are point-in-time snapshots.
 
 ---
 
